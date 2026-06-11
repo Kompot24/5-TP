@@ -19,7 +19,14 @@ namespace WinFormsApp1
             player.OnOverlap += (p, obj) =>
             {
                 richTextBox1.Text = $"[{DateTime.Now:HH:mm:ss:ff}] Игрок пересекся с {obj}\n" + richTextBox1.Text;
-                
+                if (obj is GreenCircle)
+                {
+                    objects.Remove(obj);
+                    result++;
+                    textBox1.Text = $"Счётчик: {result}";
+                    richTextBox1.Text = $"[{DateTime.Now:HH:mm:ss:ff}] Игрок пересекся с {obj} + 1 очко\n" + richTextBox1.Text;
+                    createGreenCircle();
+                }
 
             };
 
@@ -37,8 +44,17 @@ namespace WinFormsApp1
 
             objects.Add(new MyRectangle(50, 50, 0));
             objects.Add(new MyRectangle(100, 100, 45));
+            for (int i = 0; i < 3; i++)
+            {
+                createGreenCircle();
+            }
         }
 
+        private void createGreenCircle()
+        {
+            GreenCircle circle = new GreenCircle(rnd.Next(50, pictureBox1.Width - 50), rnd.Next(50, pictureBox1.Height - 50), 0);
+            objects.Add(circle);
+        }
 
 
         private void pictureBox1_Paint(object sender, PaintEventArgs e)

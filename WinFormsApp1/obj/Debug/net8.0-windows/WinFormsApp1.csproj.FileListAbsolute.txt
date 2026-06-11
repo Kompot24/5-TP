@@ -30,11 +30,6 @@ G:\dz\C#\5\WinFormsApp1\obj\Debug\net8.0-windows\refint\WinFormsApp1.dll
 G:\dz\C#\5\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.pdb
 G:\dz\C#\5\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.genruntimeconfig.cache
 G:\dz\C#\5\WinFormsApp1\obj\Debug\net8.0-windows\ref\WinFormsApp1.dll
-D:\dz\С#\5\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.exe
-D:\dz\С#\5\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.deps.json
-D:\dz\С#\5\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.runtimeconfig.json
-D:\dz\С#\5\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.dll
-D:\dz\С#\5\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.pdb
 D:\dz\С#\5\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.Form1.resources
 D:\dz\С#\5\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.GenerateResource.cache
 D:\dz\С#\5\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
@@ -45,5 +40,10 @@ D:\dz\С#\5\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.sourcelink.json
 D:\dz\С#\5\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.dll
 D:\dz\С#\5\WinFormsApp1\obj\Debug\net8.0-windows\refint\WinFormsApp1.dll
 D:\dz\С#\5\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.pdb
+D:\dz\С#\5\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.exe
+D:\dz\С#\5\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.deps.json
+D:\dz\С#\5\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.runtimeconfig.json
+D:\dz\С#\5\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.dll
+D:\dz\С#\5\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.pdb
 D:\dz\С#\5\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.genruntimeconfig.cache
 D:\dz\С#\5\WinFormsApp1\obj\Debug\net8.0-windows\ref\WinFormsApp1.dll
