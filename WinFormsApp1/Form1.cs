@@ -27,6 +27,14 @@ namespace WinFormsApp1
                     richTextBox1.Text = $"[{DateTime.Now:HH:mm:ss:ff}] Игрок пересекся с {obj} + 1 очко\n" + richTextBox1.Text;
                     createGreenCircle();
                 }
+                if(obj is RedCircle)
+                {
+                    objects.Remove(obj);
+                    result--;
+                    textBox1.Text = $"Счётчик: {result}";
+                    richTextBox1.Text = $"[{DateTime.Now:HH:mm:ss:ff}] Игрок пересекся с {obj} - 1 очко\n" + richTextBox1.Text;
+                    createRedCircle();
+                }
 
             };
 
@@ -48,6 +56,7 @@ namespace WinFormsApp1
             {
                 createGreenCircle();
             }
+            createRedCircle();
         }
 
         private void createGreenCircle()
@@ -56,6 +65,11 @@ namespace WinFormsApp1
             objects.Add(circle);
         }
 
+        private void createRedCircle()
+        {
+            RedCircle circle = new RedCircle(rnd.Next(50, pictureBox1.Width - 50), rnd.Next(50, pictureBox1.Height - 50), 0);
+            objects.Add(circle);
+        }
 
         private void pictureBox1_Paint(object sender, PaintEventArgs e)
         {
